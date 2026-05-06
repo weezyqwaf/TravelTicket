@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Міні-Агрегатор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1 class="app-title">Всі шляхи 🗺️</h1>
+    
+    <nav class="tabs">
+        <button class="tab-btn active" onclick="showTab('search', this)">🔍 Пошук</button>
+        <button class="tab-btn" onclick="showTab('saved', this)">❤️ Збережене</button>
+    </nav>
+
+    <div id="tab-search" class="tab-content active">
+        <div class="search-box">
+            <select id="cityFrom">
+                <option value="Харків" selected>Харків</option>
+                <option value="Київ">Київ</option>
+                <option value="Одеса">Одеса</option>
+                <option value="Дніпро">Дніпро</option>
+                <option value="Львів">Львів</option>
+                <option value="Запоріжжя">Запоріжжя</option>
+                <option value="Вінниця">Вінниця</option>
+                <option value="Полтава">Полтава</option>
+                <option value="Чернігів">Чернігів</option>
+                <option value="Івано-Франківськ">Івано-Франківськ</option>
+            </select>
+            
+            <select id="cityTo">
+                <option value="Харків">Харків</option>
+                <option value="Київ" selected>Київ</option>
+                <option value="Одеса">Одеса</option>
+                <option value="Дніпро">Дніпро</option>
+                <option value="Львів">Львів</option>
+                <option value="Запоріжжя">Запоріжжя</option>
+                <option value="Вінниця">Вінниця</option>
+                <option value="Полтава">Полтава</option>
+                <option value="Чернігів">Чернігів</option>
+                <option value="Івано-Франківськ">Івано-Франківськ</option>
+            </select>
+
+            <button onclick="searchTickets()">Знайти квитки ✨</button>
+        </div>
+        <div id="search-results"></div>
+    </div>
+
+    <div id="tab-saved" class="tab-content">
+        <div id="saved-results">
+            <p style="text-align: center; color: #a0aec0; margin-top: 20px;">Порожньо</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        Виконав Потапенко Ілля Андрійович, групи 223-нб<br>
+        Харків, Національний технічний інститут ХПІ
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
